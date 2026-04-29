@@ -1,0 +1,15 @@
+---
+title: "REPORT TITLE"
+format: pdf
+---
+
+```{r setup, include=FALSE}
+library(dplyr, warn.conflicts = FALSE)
+
+table_caption <- paste0(params$inputs$kpi_name, " - ",
+                       params$inputs$irclass,
+                       if (params$inputs$irclass == "First-year") " students" else "s"
+                       )
+```
+
+

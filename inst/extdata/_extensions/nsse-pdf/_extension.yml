@@ -1,0 +1,16 @@
+title: "NSSE[yy] Report"
+author: NSSE
+version: 1.0.0
+quarto-required: ">=1.9.0"
+contributes:
+  formats:
+    typst:
+      template-partials:
+        - typst-template.typ
+        - typst-show.typ
+      pdf-standard: ua-1
+params:
+  summarized_data: NULL
+  inputs: NULL
+  endnotes: TRUE
+
